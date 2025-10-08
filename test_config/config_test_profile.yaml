@@ -1,0 +1,99 @@
+alerts:
+  alert_cooldown_seconds: 2.0
+  enable_sound_alerts: true
+  known_face_alert: false
+  max_alerts_per_minute: 30
+  notification_duration: 5
+  notification_system: true
+  save_unknown_faces: true
+  sound_volume: 0.7
+  target_detection_alert: true
+  unknown_face_alert: true
+backup:
+  backup_interval_hours: 24
+  backup_location: backups
+  backup_notifications: true
+  backup_on_exit: true
+  compress_backups: true
+  enable_auto_backup: true
+  include_images_in_backup: true
+  max_backups: 30
+camera:
+  auto_exposure: true
+  brightness: 0.5
+  camera_index: 0
+  contrast: 0.5
+  flip_horizontal: false
+  flip_vertical: false
+  fps_target: 30
+  resolution_height: 480
+  resolution_width: 640
+  saturation: 0.5
+created_at: '2025-10-08T03:41:54.038413'
+emotions:
+  emotion_confidence: 0.5
+  emotion_model: opencv
+  emotion_smoothing: true
+  emotions_to_detect:
+  - neutral
+  - happy
+  - sad
+  - angry
+  - fear
+  - surprise
+  - disgust
+  enable_emotions: false
+  show_emotion_confidence: true
+  smoothing_factor: 0.3
+general:
+  auto_save: true
+  check_updates: true
+  language: fr
+  log_level: INFO
+  max_log_files: 10
+  startup_mode: detection
+  theme: dark
+modified_at: '2025-10-08T03:41:54.038413'
+performance:
+  cache_size: 100
+  enable_frame_caching: true
+  enable_gpu_acceleration: false
+  enable_multithreading: true
+  frame_skip_factor: 1
+  max_cpu_cores: 4
+  memory_limit_mb: 1024
+  processing_queue_size: 10
+profile_name: test_profile
+recognition:
+  confidence_threshold: 0.6
+  enable_face_alignment: true
+  enable_preprocessing: true
+  lbph_grid_x: 8
+  lbph_grid_y: 8
+  lbph_neighbors: 8
+  lbph_radius: 1
+  max_faces_per_frame: 10
+  min_face_size: 30
+  recognition_method: SIFT
+  recognition_model: opencv
+security:
+  anonymize_logs: true
+  audit_logs: true
+  data_retention_days: 90
+  encrypt_face_data: false
+  password_protect_config: false
+  require_auth_for_changes: false
+  secure_mode: false
+ui:
+  always_on_top: false
+  auto_hide_controls: false
+  control_panel_width: 200
+  info_panel_width: 250
+  remember_window_position: true
+  show_detection_stats: true
+  show_fps: true
+  window_height: 800
+  window_width: 1200
+  window_x: 100
+  window_y: 100
+version: 2.0.0
