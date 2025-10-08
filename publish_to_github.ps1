@@ -4,13 +4,9 @@
 Write-Host "🎯 CERDO - Publication sur GitHub" -ForegroundColor Cyan
 Write-Host "=================================" -ForegroundColor Cyan
 
-# Demander le nom d'utilisateur GitHub
-$username = Read-Host "📝 Entrez votre nom d'utilisateur GitHub"
-
-if ([string]::IsNullOrWhiteSpace($username)) {
-    Write-Host "❌ Nom d'utilisateur requis !" -ForegroundColor Red
-    exit 1
-}
+# Configuration automatique pour Molembe
+$username = "Molembe"
+Write-Host "📝 Utilisateur GitHub configuré : $username" -ForegroundColor Green
 
 Write-Host "🔗 Configuration du remote GitHub..." -ForegroundColor Yellow
 $repoUrl = "https://github.com/$username/reconnaissance-faciale-cerdo.git"
